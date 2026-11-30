@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagens Dinâmicas</title>
+</head>
+<body>
+    <h1>Imagens Dinâmicas</h1>
+    <p>Aumente e diminua esta aba e veja como a imagem muda de grande(G), medio(M) e pequeno(P)</p>
+
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/foto-p.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="imagens/foto-m.png" type="image/png">
+        <img src="imagens/foto-g.png" alt="foto dinamica">
+    </picture>
+
+    <h1>Audios</h1>
+    
+    <!-- <audio src="midia/Pulsar - The Grey Room _ Density & Time.mp3" controls autoplay loop></audio>< Forma 1 --> 
+
+    <audio preload="metadata" controls>
+        <source src="midia/Pulsar - The Grey Room _ Density & Time.mp3" type="audio/mpeg">
+        <p>se não for so <a href="midia/Pulsar - The Grey Room _ Density & Time.mp3" download="midia/Pulsar - The Grey Room _ Density & Time.mp3" type="audio/mpeg">baixa aqui</a></p>
+    </audio><!-- forma 2 -->
+</body>
+</html>
